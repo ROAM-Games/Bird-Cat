@@ -149,8 +149,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Mole
   animator: {fileID: 7041659786141620803}
-  moleState: 2
-  wantedMoleState: 2
+  rigidbody: {fileID: 3616539470011101265}
+  arenaCollider: {fileID: 6378188785334861623}
+  moleCollider: {fileID: 6406594226963802295}
+  playerLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  startedBoss: 0
+  moleState: 3
+  wantedMoleState: 3
 --- !u!50 &3616539470011101265
 Rigidbody2D:
   serializedVersion: 5
@@ -159,7 +166,7 @@ Rigidbody2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7279235051333267834}
-  m_BodyType: 0
+  m_BodyType: 1
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
@@ -256,5 +263,10 @@ PrefabInstance:
 --- !u!4 &5772735023756151774 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3067939088084020837, guid: 9f99de64fb1294a57b4f0930f1210436, type: 3}
+  m_PrefabInstance: {fileID: 8831380420508100027}
+  m_PrefabAsset: {fileID: 0}
+--- !u!70 &6406594226963802295 stripped
+CapsuleCollider2D:
+  m_CorrespondingSourceObject: {fileID: 2479115264982469900, guid: 9f99de64fb1294a57b4f0930f1210436, type: 3}
   m_PrefabInstance: {fileID: 8831380420508100027}
   m_PrefabAsset: {fileID: 0}

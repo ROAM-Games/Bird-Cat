@@ -2,6 +2,7 @@ using System.Security.Cryptography.X509Certificates;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using System.Collections;
 
 public class PlayerStateMachine : MonoBehaviour
 {
@@ -42,7 +43,10 @@ public class PlayerStateMachine : MonoBehaviour
     public float jumpGracePeriod = 0.1f;
     public float birdBottomSpeedMultiplier = 0.6f;
     public Vector2 spawnPoint = new Vector2(-28.2f, 1.51f);
-    public float health = 100;
+    public int health;
+    public int maxHealth = 100;
+    public float iFrame = 0.75f;
+    public bool isInvincible = false;
     private bool wallGrab = false;
     private float wallJumpCoyoteTime;
     private float JumpCoyoteTime;
@@ -60,6 +64,7 @@ public class PlayerStateMachine : MonoBehaviour
         playerCollider = playerParent.GetComponent<Collider2D>();
         groundLayer = LayerMask.GetMask("Ground");
         spikeLayer = LayerMask.GetMask("Spike");
+        health = maxHealth;
     }
 
     // Update is called once per frame
@@ -90,7 +95,24 @@ public class PlayerStateMachine : MonoBehaviour
 
     public void KnockBack(Vector2 value)
     {
-        playerRigidbody.AddForce(value);
+        playerRigidbody.AddForce(value,ForceMode2D.Impulse);
+    }
+
+    public void takeHit(int damage, float direction){
+        Debug.Log("HEHEHEHEHHEHEHEHEHEHEHE");
+        if(isInvincible) return;
+        health -= damage;
+        StartCoroutine(ActiveIFrames());
+        KnockBack(new Vector2(10*direction,5));
+        Debug.Log("Yoooo");
+
+    }
+
+    private IEnumerator ActiveIFrames()
+    {
+        isInvincible =true;
+        yield return new WaitForSeconds(iFrame);
+        isInvincible = false;
     }
 
     void handleStateTransitions()

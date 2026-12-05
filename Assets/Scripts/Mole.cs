@@ -5,6 +5,12 @@ public class Mole : MonoBehaviour
 {
     public Animator animator;
     public Rigidbody2D rigidbody;
+    public Collider2D arenaCollider;
+    public Collider2D moleCollider;
+    public LayerMask playerLayer;
+    public bool startedBoss = false;
+
+    private PlayerStateMachine player;
     public enum moleStates
     {
         DIVE,
@@ -15,7 +21,7 @@ public class Mole : MonoBehaviour
     }
 
     public moleStates moleState = moleStates.IDLE;
-    public moleStates wantedMoleState = moleStates.POPUP;
+    public moleStates wantedMoleState = moleStates.IDLE;
 
     void Start()
     {
@@ -26,6 +32,19 @@ public class Mole : MonoBehaviour
     {
         handleStateTransition();
         handleStates();
+        if(PlayerInCollider(playerLayer, arenaCollider)!= null && !startedBoss){
+            // arenaCollider.isTrigger = false;
+            startedBoss = true;
+            animator.SetTrigger("POPUP");
+        }
+        player = PlayerInCollider(playerLayer, moleCollider);
+        if(player != null)
+        {
+            Debug.Log("HE HIT ME MANAGER YOU NEED TO REMOVE HIM!");
+            float direction = player.playerRigidbody.position.x <= rigidbody.position.x ? -1 : 1;
+            player.takeHit(2, direction);//TODO fix the directions
+        }
+
     }
 
     public void handleStateTransition()
@@ -34,7 +53,6 @@ public class Mole : MonoBehaviour
 
         moleState = wantedMoleState;
 
-        // Fire triggers ONCE when entering the state
         switch (moleState)
         {
             case moleStates.IDLE:
