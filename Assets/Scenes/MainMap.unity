@@ -1194218,11 +1194218,7 @@ Transform:
   m_GameObject: {fileID: 1552839176}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0.000000012276914, z: -3.9670666e-17, w: 1}
-<<<<<<< Updated upstream
   m_LocalPosition: {x: 78.4825, y: 30.479996, z: -10}
-=======
-  m_LocalPosition: {x: 38.4825, y: 61.22998, z: -10}
->>>>>>> Stashed changes
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1198840,11 +1198836,7 @@ Transform:
   m_GameObject: {fileID: 1696004957}
   serializedVersion: 2
   m_LocalRotation: {x: -4.8703336e-25, y: -0.000000012276914, z: -5.9792666e-33, w: 1}
-<<<<<<< Updated upstream
   m_LocalPosition: {x: 78.4825, y: 30.479996, z: -10}
-=======
-  m_LocalPosition: {x: 38.4825, y: 61.22998, z: -10}
->>>>>>> Stashed changes
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1199046,19 +1199038,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9184528836677770300, guid: 5dba36f6afb7aeb4385fe8d69801339a, type: 3}
       propertyPath: m_LocalPosition.x
-<<<<<<< Updated upstream
       value: 78.4825
       objectReference: {fileID: 0}
     - target: {fileID: 9184528836677770300, guid: 5dba36f6afb7aeb4385fe8d69801339a, type: 3}
       propertyPath: m_LocalPosition.y
       value: 30.479996
-=======
-      value: 38.4825
-      objectReference: {fileID: 0}
-    - target: {fileID: 9184528836677770300, guid: 5dba36f6afb7aeb4385fe8d69801339a, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 61.22998
->>>>>>> Stashed changes
       objectReference: {fileID: 0}
     - target: {fileID: 9184528836677770300, guid: 5dba36f6afb7aeb4385fe8d69801339a, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1266922,7 +1266906,6 @@ SceneRoots:
   - {fileID: 1279040713}
   - {fileID: 1552839180}
   - {fileID: 716941220}
-<<<<<<< Updated upstream
   - {fileID: 803491207}
   - {fileID: 651298457}
   - {fileID: 796635718}
@@ -1266966,7 +1266949,3 @@ SceneRoots:
   - {fileID: 494701539}
   - {fileID: 1513621719}
   - {fileID: 443534621}
-=======
-  - {fileID: 1601070841}
-  - {fileID: 314384662}
->>>>>>> Stashed changes
