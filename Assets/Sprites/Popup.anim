@@ -58,6 +58,8 @@ AnimationClip:
       value: {fileID: -187051147202944427, guid: 0cb4c9beb0025425ba3de707108f8cbd, type: 3}
     - time: 0.71666664
       value: {fileID: -4999475341127434162, guid: 0cb4c9beb0025425ba3de707108f8cbd, type: 3}
+    - time: 0.76666665
+      value: {fileID: -4999475341127434162, guid: 0cb4c9beb0025425ba3de707108f8cbd, type: 3}
     attribute: m_Sprite
     path: Mole Controller/Mole/Capsule
     classID: 212
@@ -92,6 +94,7 @@ AnimationClip:
       metaData: 0
     pptrCurveMapping:
     - {fileID: -187051147202944427, guid: 0cb4c9beb0025425ba3de707108f8cbd, type: 3}
+    - {fileID: -4999475341127434162, guid: 0cb4c9beb0025425ba3de707108f8cbd, type: 3}
     - {fileID: -4999475341127434162, guid: 0cb4c9beb0025425ba3de707108f8cbd, type: 3}
   m_AnimationClipSettings:
     serializedVersion: 2
@@ -195,4 +198,11 @@ AnimationClip:
   m_EulerEditorCurves: []
   m_HasGenericRootTransform: 0
   m_HasMotionFloatCurves: 0
-  m_Events: []
+  m_Events:
+  - time: 0.76666665
+    functionName: OnAnimationEnd
+    data: POPUP
+    objectReferenceParameter: {fileID: 0}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0

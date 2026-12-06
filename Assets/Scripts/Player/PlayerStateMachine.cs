@@ -44,7 +44,7 @@ public class PlayerStateMachine : MonoBehaviour
     public float birdBottomSpeedMultiplier = 0.6f;
     public Vector2 spawnPoint = new Vector2(-28.2f, 1.51f);
     public int health;
-    public int maxHealth = 100;
+    public int maxHealth = 20;
     public float iFrame = 0.75f;
     public bool isInvincible = false;
     private bool wallGrab = false;

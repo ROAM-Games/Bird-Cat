@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 4097360199329734615}
   - component: {fileID: 6378188785334861623}
   - component: {fileID: 7041659786141620803}
+  - component: {fileID: 4905364555838562455}
   m_Layer: 0
   m_Name: Areabounds
   m_TagString: Untagged
@@ -102,6 +103,19 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &4905364555838562455
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4067772241820321855}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd54a13b5e6a14b1ba2c81118aaeda10, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MoleAnimationRelay
+  moleScript: {fileID: 405197004169626246}
 --- !u!1 &7279235051333267834
 GameObject:
   m_ObjectHideFlags: 0
@@ -129,7 +143,7 @@ Transform:
   m_GameObject: {fileID: 7279235051333267834}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: -5.5625, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -154,7 +168,7 @@ MonoBehaviour:
   moleCollider: {fileID: 6406594226963802295}
   playerLayer:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 64
   startedBoss: 0
   moleState: 3
   wantedMoleState: 3
@@ -204,6 +218,10 @@ PrefabInstance:
     - target: {fileID: 2082929674430133246, guid: 9f99de64fb1294a57b4f0930f1210436, type: 3}
       propertyPath: m_Enabled
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2479115264982469900, guid: 9f99de64fb1294a57b4f0930f1210436, type: 3}
+      propertyPath: m_IsTrigger
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3067939088084020837, guid: 9f99de64fb1294a57b4f0930f1210436, type: 3}
       propertyPath: m_LocalPosition.x
